@@ -1,4 +1,4 @@
-FROM golang:1.26.11-alpine AS gobuild
+FROM golang:1.26.12-alpine AS gobuild
 
 WORKDIR /build
 
